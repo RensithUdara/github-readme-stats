@@ -12,8 +12,4 @@ vercel_token
 *.code-workspace
 
 .vercel
-.env
-.vscode/*
-.env.*
-.env.local
-.env.production
+config.bat
